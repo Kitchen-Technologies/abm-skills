@@ -1,0 +1,32 @@
+{
+  "name": "kitchen-abm",
+  "interface": {
+    "displayName": "Kitchen ABM skills"
+  },
+  "plugins": [
+    {
+      "name": "kitchen-abm-core",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kitchen-abm-core"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kitchen-abm-all",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kitchen-abm-all"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

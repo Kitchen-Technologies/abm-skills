@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kitchen-abm-all",
+  "version": "1.0.0",
+  "description": "All 120 account-based marketing (ABM) research skills from Kitchen plus the router skill: foundations, platform evaluation, economics, industry playbooks and partner-led growth.",
+  "author": {
+    "name": "Kitchen Technologies Pty Ltd",
+    "email": "kitchen@getkitchen.org",
+    "url": "https://getkitchen.org"
+  },
+  "homepage": "https://getkitchen.org/research/",
+  "repository": "https://github.com/getkitchen/abm-skills",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "abm",
+    "account-based-marketing",
+    "b2b-marketing",
+    "go-to-market",
+    "demand-generation",
+    "buying-committee",
+    "intent-data",
+    "co-sell",
+    "agent-skills"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Kitchen ABM (all skills)",
+        "shortDescription": "All 120 account-based marketing (ABM) research skills from Kitchen plus the router skill: foundations, platform",
+        "longDescription": "All 120 account-based marketing (ABM) research skills from Kitchen plus the router skill: foundations, platform evaluation, economics, industry playbooks and partner-led growth.",
+        "developerName": "Kitchen",
+        "category": "Productivity",
+        "websiteURL": "https://getkitchen.org",
+        "privacyPolicyURL": "https://getkitchen.org/privacy.html",
+        "termsOfServiceURL": "https://getkitchen.org/terms.html",
+        "defaultPrompt": [
+          "Explain account-based marketing and whether it fits our company.",
+          "Help me map the buying committee for our top target account."
+        ]
+      }
+    }
+  }
+}

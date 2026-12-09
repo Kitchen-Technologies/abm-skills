@@ -1,0 +1,187 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "top",
+  "groupings": [
+    {
+      "title": "Start here",
+      "description": "Core pack and the router skill.",
+      "skills": [
+        "kitchen-abm-router",
+        "abm-101",
+        "abm-platform-pricing",
+        "6sense-vs-demandbase",
+        "demandbase-alternatives",
+        "buying-committee-mapping",
+        "abm-tiering-guide",
+        "abm-pilot-budget-template",
+        "account-warm-up-playbook",
+        "abm-roi-measurement-framework",
+        "managed-abm-vs-platform",
+        "intent-signal-prioritization",
+        "aws-isv-accelerate"
+      ]
+    },
+    {
+      "title": "ABM Foundations",
+      "description": "What ABM is, how it differs from demand gen, and how to make the case internally.",
+      "skills": [
+        "abm-101",
+        "abm-as-gtm-motion",
+        "abm-for-mid-market",
+        "abm-for-series-b",
+        "abm-multi-channel-framework",
+        "abm-tiering-guide",
+        "abm-timeline-to-roi",
+        "abm-vs-abs",
+        "abm-vs-traditional-roi",
+        "ai-native-abm",
+        "inbound-abm-hybrid",
+        "lean-abm-stack"
+      ]
+    },
+    {
+      "title": "ABM Evaluation",
+      "description": "Comparing ABM platforms, agencies, managed services and in-house builds.",
+      "skills": [
+        "6sense-vs-demandbase",
+        "abm-agency-attribution",
+        "abm-agency-costs",
+        "abm-agency-specialization",
+        "abm-headcount-requirements",
+        "abm-implementation-timeline",
+        "abm-native-vs-map",
+        "abm-operations-leadership",
+        "abm-platform-evaluation-framework",
+        "abm-platform-feature-spec",
+        "abm-platform-pricing",
+        "abm-vs-demand-gen-tools",
+        "agency-vs-in-house",
+        "demandbase-alternatives",
+        "intent-data-architecture",
+        "intent-data-quality",
+        "managed-abm-vs-platform",
+        "mid-market-abm-platform",
+        "minimal-abm-stack",
+        "platform-crm-integration",
+        "progressive-abm-tech-stack",
+        "sales-engagement-abm-integration"
+      ]
+    },
+    {
+      "title": "Economics",
+      "description": "ABM budgets, unit economics, ROI, payback and forecasting.",
+      "skills": [
+        "abm-1to1-economics",
+        "abm-ad-spend-roi",
+        "abm-budget-components",
+        "abm-budget-percentage",
+        "abm-cac-calculation",
+        "abm-cost-management",
+        "abm-customer-lifetime-value",
+        "abm-investment-scenario-models",
+        "abm-payback-period",
+        "abm-pilot-budget-template",
+        "abm-pipeline-forecasting",
+        "abm-roi-measurement-framework",
+        "abm-roi-sourced-vs-influenced",
+        "abm-vs-current-gtm-cost",
+        "abm-win-rate-lift",
+        "abm-year-1-revenue-impact",
+        "cost-per-opportunity",
+        "cost-per-target-account",
+        "managed-abm-vs-platform-cost",
+        "sales-cycle-compression-value"
+      ]
+    },
+    {
+      "title": "Business Challenges",
+      "description": "Specific go-to-market problems and how an account-based approach addresses them.",
+      "skills": [
+        "account-level-brand-lift",
+        "account-qualification-gates",
+        "account-warm-up-playbook",
+        "buying-committee-mapping",
+        "champion-enablement",
+        "closed-lost-reactivation",
+        "competitive-displacement-abm",
+        "deal-health-signals",
+        "expansion-abm-playbook",
+        "intent-signal-prioritization",
+        "ip-to-account-identification",
+        "mqa-to-saa-sla",
+        "multi-threaded-messaging",
+        "nurture-for-long-cycles",
+        "pipeline-without-sdrs",
+        "sales-marketing-alignment",
+        "single-source-of-truth-account",
+        "warm-account-strategy"
+      ]
+    },
+    {
+      "title": "Industry and Stage",
+      "description": "How ABM changes by industry vertical and company stage.",
+      "skills": [
+        "abm-by-business-model",
+        "abm-enterprise-deals",
+        "abm-for-cybersecurity",
+        "abm-for-fintech",
+        "abm-for-healthcare-it",
+        "abm-for-international",
+        "abm-for-series-a",
+        "abm-for-series-b-saas",
+        "abm-for-series-d",
+        "abm-mid-market-100k-acv",
+        "ciso-buying-committee",
+        "data-platform-buying-committee",
+        "efficient-abm-growth-stage",
+        "land-and-expand-abm",
+        "long-implementation-abm",
+        "marketplace-isv-abm",
+        "mid-market-abm-unit-economics",
+        "privacy-tech-buying-committee",
+        "procurement-platform-buying-committee"
+      ]
+    },
+    {
+      "title": "Partner-Led Growth",
+      "description": "Co-sell, cloud marketplaces (AWS, Microsoft) and partner-sourced pipeline.",
+      "skills": [
+        "aws-co-sell-deal-size",
+        "aws-deal-registration",
+        "aws-isv-accelerate",
+        "aws-marketplace-roi",
+        "aws-seller-activation",
+        "aws-seller-enablement",
+        "co-sell-attribution-model",
+        "co-sell-org-structure",
+        "co-sell-pipeline-targets",
+        "co-sell-ready-to-closed-won",
+        "co-sell-vs-direct-sales",
+        "competitive-co-sell-strategy",
+        "microsoft-co-sell-readiness",
+        "microsoft-marketplace-revenue",
+        "microsoft-mdf-for-abm",
+        "recession-co-sell-strategy"
+      ]
+    },
+    {
+      "title": "Purchase Readiness",
+      "description": "What a buyer needs to know before starting a program with Kitchen specifically.",
+      "skills": [
+        "kitchen-account-management",
+        "kitchen-account-targeting",
+        "kitchen-campaign-cadence",
+        "kitchen-contract-exit-terms",
+        "kitchen-data-intelligence",
+        "kitchen-data-requirements",
+        "kitchen-go-live-timeline",
+        "kitchen-implementation-cost",
+        "kitchen-kpi-framework",
+        "kitchen-performance-guarantees",
+        "kitchen-pilot-program",
+        "kitchen-security-privacy",
+        "kitchen-technical-integrations"
+      ]
+    }
+  ]
+}

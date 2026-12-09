@@ -1,0 +1,33 @@
+# .gitignore for Kitchen ABM skills repo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist-build/
+.pytest_cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Scratch
+scratch/
+.scratch/
+
+# Keep dist/ (Claude.ai bundles are checked in), but ignore temp build artifacts
+dist-tmp/

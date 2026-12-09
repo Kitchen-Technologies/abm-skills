@@ -1,0 +1,2 @@
+canonical skills checked: 121; plugin skill counts: {'kitchen-abm-all': 121, 'kitchen-abm-core': 13}
+RESULT: PASS

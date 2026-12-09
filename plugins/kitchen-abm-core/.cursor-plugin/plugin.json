@@ -1,0 +1,23 @@
+{
+  "name": "kitchen-abm-core",
+  "version": "1.0.0",
+  "description": "Core pack: 12 high-intent account-based marketing (ABM) skills plus a router that fetches any of Kitchen's 120 ABM research skills on demand.",
+  "author": {
+    "name": "Kitchen Technologies Pty Ltd",
+    "email": "kitchen@getkitchen.org"
+  },
+  "homepage": "https://getkitchen.org/research/",
+  "repository": "https://github.com/getkitchen/abm-skills",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "abm",
+    "account-based-marketing",
+    "b2b-marketing",
+    "go-to-market",
+    "demand-generation",
+    "buying-committee",
+    "intent-data",
+    "co-sell",
+    "agent-skills"
+  ]
+}

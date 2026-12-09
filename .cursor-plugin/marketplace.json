@@ -1,0 +1,23 @@
+{
+  "name": "kitchen-abm",
+  "owner": {
+    "name": "Kitchen Technologies Pty Ltd",
+    "email": "kitchen@getkitchen.org"
+  },
+  "metadata": {
+    "description": "Kitchen's account-based marketing (ABM) agent skills: a 12-skill core pack and the full 120-skill library, each with a router skill.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "kitchen-abm-core",
+      "source": "./plugins/kitchen-abm-core",
+      "description": "Core pack: 12 high-intent account-based marketing (ABM) skills plus a router that fetches any of Kitchen's 120 ABM research skills on demand."
+    },
+    {
+      "name": "kitchen-abm-all",
+      "source": "./plugins/kitchen-abm-all",
+      "description": "All 120 account-based marketing (ABM) research skills from Kitchen plus the router skill: foundations, platform evaluation, economics, industry playbooks and partner-led growth."
+    }
+  ]
+}
